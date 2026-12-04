@@ -4,8 +4,9 @@ header {
     background-color: var(--background-terciario, #000000);
 }
 
-a {
+.logo {
     display: inline-block;
     width: 68px;
     height: 64px;
+    margin: 5px 0 0 20px;
 }
