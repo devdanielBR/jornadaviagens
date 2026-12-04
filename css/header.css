@@ -21,6 +21,11 @@ header {
     margin-top: 20px;
     width: 30px;
     height: 30px;
+    cursor: pointer;
+}
+
+input[type="checkbox"]:checked ~ nav {
+    display: block;
 }
 
 nav{
