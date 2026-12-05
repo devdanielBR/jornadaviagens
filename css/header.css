@@ -53,4 +53,13 @@ nav{
 .menu-list li a {
     text-decoration: none;
     color: var(--text-color, #ffffff);
+    font-weight: var(--font-family);
+    font-size: 20px;
 }
+
+@media screen and (min-width: 768px) {
+
+    
+
+}
+
