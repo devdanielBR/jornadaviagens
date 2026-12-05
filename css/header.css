@@ -6,6 +6,7 @@ header {
     justify-content: space-between;
     align-items: flex-start;
     padding: 38px 48px;
+    position: relative;
 }
 
 .logo {
@@ -26,8 +27,30 @@ header {
 
 input[type="checkbox"]:checked ~ nav {
     display: block;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: var(--background-terciario, #000000);
 }
+
 
 nav{
     display: none;
+}
+
+.menu-list{
+    list-style: none;
+    font-family: var(--font-family, Arial, sans-serif);
+}
+
+.menu-list li{
+    margin: 14px;
+    display: inline-block;
+    
+}
+
+.menu-list li a {
+    text-decoration: none;
+    color: var(--text-color, #ffffff);
 }
