@@ -16,11 +16,11 @@ header {
   
 }
 
-.logo-mobile{
+.img-mobile{
     display: block;
 }
 
-.logo-desktop{
+.img-desktop{
     display: none;
 }
 
@@ -107,7 +107,7 @@ nav{
         display: none;
     }
 
-    .menu-container a a:hover{
+    .menu-container a:hover{
         color: red;
     }
 }
