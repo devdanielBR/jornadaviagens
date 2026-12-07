@@ -52,7 +52,7 @@ body{
 .button{
   width: 280px;
   right: 64px;
-  color: var(--botao);
+  color: white;
   font-weight: 600;
   font-size: 20px;
   background-color: #b81515;
@@ -66,4 +66,10 @@ body{
   .section-title h2{
     font-size: 32px;
   }
+}
+
+@media screen and (min-width: 1024px) {
+   .button:hover{
+    background-color: green;
+   }
 }
