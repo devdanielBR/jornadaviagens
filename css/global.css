@@ -27,3 +27,30 @@
   padding: 0;
   box-sizing: border-box;
 }
+
+body{
+  font-family:"Montserrat";
+  color: var(--texto-secundario);
+}
+
+.section-title h2{
+  font-size: 28px;
+  font-weight: bold;
+  margin: 0;
+  text-align: center;
+}
+
+.section-title hr{
+  width: 180px;
+  height: 4px;
+  margin: 2px auto 0;
+  border: 0;
+  background-color: var(--texto);
+  margin: 16px auto 32px;
+}
+
+@media  screen and (min-width: 768px) {
+  .section-title h2{
+    font-size: 32px;
+  }
+}
