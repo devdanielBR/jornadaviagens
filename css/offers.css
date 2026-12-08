@@ -33,3 +33,38 @@
     margin: 24px;
     display: inline-block;
 }
+
+.card.japao{
+   background: url(../img/card-japão.jpg) no-repeat;
+   background-size: cover;
+}
+
+.card.sanandress{
+    background: url(../img/card-san-andress.jpg) no-repeat;
+    background-size: cover;
+}
+   
+.card.paraiba{
+    background: url(../img/card-paraíba.jpg) no-repeat;
+    background-size: cover;
+}
+
+.card.manaus{
+    background: url(../img/card-manaus.jpg) no-repeat;
+    background-size: cover;
+}
+
+@media screen and (min-width: 1024px) {
+.card{
+        width: 588px;
+        height: 308px;
+    }
+
+.card header h3{
+    font-size: 48px;
+}
+
+.card header span{
+    font-size: 40px;
+}
+}
