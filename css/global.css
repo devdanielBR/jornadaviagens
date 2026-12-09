@@ -48,12 +48,11 @@ section .hero{
   margin: 0 auto 32px;
 }
 
-.section-title h2{
-  font-size: 28px;
-  font-weight: bold;
-  margin: 0;
+section h2{
   text-align: center;
+  margin-top: 30px;
 }
+
 
 .section-title hr{
   width: 180px;
@@ -62,6 +61,10 @@ section .hero{
   border: 0;
   background-color: var(--texto);
   margin: 16px auto 32px;
+}
+
+.payments{
+  margin-bottom: 80px;
 }
 
 .button{
