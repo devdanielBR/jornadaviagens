@@ -1,4 +1,4 @@
-header {
+.main-header {
 
     background-color: var(--background-terciario, #000000);
     display: flex;
