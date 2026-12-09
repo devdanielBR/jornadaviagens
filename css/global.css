@@ -63,6 +63,21 @@ section h2{
   margin: 16px auto 32px;
 }
 
+.content-title{
+  font-size: 20px;
+  line-height: 32px;
+}
+
+.content-text{
+  font-size: 24px;
+  margin-top: 10px;
+  padding: 20px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+
+
 .payments{
   margin-bottom: 80px;
 }
