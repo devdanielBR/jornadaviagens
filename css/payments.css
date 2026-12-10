@@ -1,0 +1,48 @@
+.payments .image-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    height: 460px;
+    margin-top: 24px;
+    width: 100%;
+}
+
+.payments .image-gallery .image-bag {
+    background: url("../img/Montagem japão 1.png");
+    background-size: cover;
+   background-position: center;
+}
+
+.payments .image-gallery .image-passport {
+    background: url("../img/Montagem japão 2.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.payments .image-gallery .image-people {
+    background: url("../img/Montagem japão 3.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.payments .image-gallery .image-people.colspan-2 {
+    grid-column: span 2;
+}
+
+@media screen and (min-width:768px){
+    .payments .content-container {
+        margin-top: 20px;
+        display: flex;
+        justify-content: space-between;
+    }
+}
+
+@media screen and (min-width:1440px){
+    .payments .text-content{
+        width: 360px;
+    }
+
+    .payments .content-container .image-gallery{
+        width: 790px;
+    }
+}
