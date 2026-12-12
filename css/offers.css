@@ -8,12 +8,17 @@
 .card{
     background-color: black;
     color: var(--texto-primario, #ffffff);
-    width: 312px;
+    width: 100%;
     height: 288px;
     box-sizing: border-box;
     padding: 24px 16px;
     border-radius: 16px;
     text-align: center;
+}
+
+.card .button{
+    width: 100%;
+    min-width: 0;
 }
 
 .card header{

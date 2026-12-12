@@ -34,7 +34,7 @@ body{
 }
 
 section{
-  width: 312px;
+  width: min(312px, calc(100vw - 32px));
   margin: 0 auto;
 }
 

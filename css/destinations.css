@@ -1,5 +1,5 @@
 .destinations {
-  width: 312px;
+  width: min(312px, calc(100vw - 32px));
   margin: 0 auto;
 }
 
@@ -57,7 +57,8 @@
 }
 
 .destinations-items .button {
-  width: 280px;
+  width: 100%;
+  min-width: 0;
 }
 
 @media screen and (min-width: 768px) {
